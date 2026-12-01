@@ -1,7 +1,7 @@
 {
   "id": "do-chat-ao-agente-v72",
   "lang": "en",
-  "url": "https://linnoff88-dev.github.io/
+  "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v72/
   "nome": "From chat to agent",
   "sub": "Program overview",
   "volta": {
@@ -15,9 +15,9 @@
     "t": "23 exercises with \"done when\"",
     "texto": "Four lists, one per sequence. Move on to the next only when it is true.",
     "link": "Open the exercises",
-    "href": "https://linnoff88-dev.github.io/
-    "href_en": "https://linnoff88-dev.github.io/
-    "href_es": "https://linnoff88-dev.github.io/
+    "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v72/
+    "href_en": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v72/
+    "href_es": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v72/
   },
   "rodape": "ARCKHÉ AI · open and free content · ARCKHÉ Learning v7.2 format · <a href=\"https://eventos.ARCKHÉ.pro/do-chat-ao-agente/\">eventos.ARCKHÉ.pro/do-chat-ao-agente</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a> · <a href=\"https://www.ARCKHÉ AI/cursos/323-do-chat-ao-agente-terminal-assistente-proprio-filas-e-redes-no-automatico/\">Full details of this course on ARCKHÉ AI</a> · <a href=\"https://www.ARCKHÉ AI/aprender-inteligencia-artificial/\">Guide: how to learn artificial intelligence</a>",
   "videos": {
@@ -27,15 +27,15 @@
       "mp4": "https://github.com/linnoff88-dev/jornada-agentes/releases/download/video-v2.0.0/jornada-jornada-ia-16x9.mp4",
       "vtt": "assets/vtt/jornada-ia.vtt",
       "poster": "assets/img/jornada-ia.jpg",
-      "pagina": "https://linnoff88-dev.github.io/
+      "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v72/
       "idiomas": {
         "en": {
           "vtt": "assets/vtt/jornada-ia-en.vtt",
-          "pagina": "https://linnoff88-dev.github.io/
+          "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v72/
         },
         "es": {
           "vtt": "assets/vtt/jornada-ia-es.vtt",
-          "pagina": "https://linnoff88-dev.github.io/
+          "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v72/
         }
       }
     },
@@ -45,15 +45,15 @@
       "mp4": "https://github.com/linnoff88-dev/jornada-agentes/releases/download/video-v2.0.0/jornada-seq1-oswork-16x9.mp4",
       "vtt": "assets/vtt/seq1-oswork.vtt",
       "poster": "assets/img/seq1-oswork.jpg",
-      "pagina": "https://linnoff88-dev.github.io/
+      "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v72/
       "idiomas": {
         "en": {
           "vtt": "assets/vtt/seq1-oswork-en.vtt",
-          "pagina": "https://linnoff88-dev.github.io/
+          "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v72/
         },
         "es": {
           "vtt": "assets/vtt/seq1-oswork-es.vtt",
-          "pagina": "https://linnoff88-dev.github.io/
+          "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v72/
         }
       }
     },
@@ -63,15 +63,15 @@
       "mp4": "https://github.com/linnoff88-dev/jornada-agentes/releases/download/video-v2.0.0/jornada-seq2-jarvis-16x9.mp4",
       "vtt": "assets/vtt/seq2-jarvis.vtt",
       "poster": "assets/img/seq2-jarvis.jpg",
-      "pagina": "https://linnoff88-dev.github.io/
+      "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v72/
       "idiomas": {
         "en": {
           "vtt": "assets/vtt/seq2-jarvis-en.vtt",
-          "pagina": "https://linnoff88-dev.github.io/
+          "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v72/
         },
         "es": {
           "vtt": "assets/vtt/seq2-jarvis-es.vtt",
-          "pagina": "https://linnoff88-dev.github.io/
+          "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v72/
         }
       }
     },
@@ -81,15 +81,15 @@
       "mp4": "https://github.com/linnoff88-dev/jornada-agentes/releases/download/video-v2.0.0/jornada-seq3-filas-16x9.mp4",
       "vtt": "assets/vtt/seq3-filas.vtt",
       "poster": "assets/img/seq3-filas.jpg",
-      "pagina": "https://linnoff88-dev.github.io/
+      "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v72/
       "idiomas": {
         "en": {
           "vtt": "assets/vtt/seq3-filas-en.vtt",
-          "pagina": "https://linnoff88-dev.github.io/
+          "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v72/
         },
         "es": {
           "vtt": "assets/vtt/seq3-filas-es.vtt",
-          "pagina": "https://linnoff88-dev.github.io/
+          "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v72/
         }
       }
     },
@@ -99,15 +99,15 @@
       "mp4": "https://github.com/linnoff88-dev/jornada-agentes/releases/download/video-v2.0.0/jornada-seq4-redes-16x9.mp4",
       "vtt": "assets/vtt/seq4-redes.vtt",
       "poster": "assets/img/seq4-redes.jpg",
-      "pagina": "https://linnoff88-dev.github.io/
+      "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v72/
       "idiomas": {
         "en": {
           "vtt": "assets/vtt/seq4-redes-en.vtt",
-          "pagina": "https://linnoff88-dev.github.io/
+          "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v72/
         },
         "es": {
           "vtt": "assets/vtt/seq4-redes-es.vtt",
-          "pagina": "https://linnoff88-dev.github.io/
+          "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v72/
         }
       }
     }
@@ -149,7 +149,7 @@
           "rot": "Step 1 · 8 lessons",
           "t": "From chat to terminal",
           "l": "Open the terminal without fear, install the agent, set up the folder with rules, save every version with Git and put your page online.",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v72/
           "href_idioma": true,
           "img": "assets/img/cursos/terminal.jpg"
         },
@@ -157,7 +157,7 @@
           "rot": "Step 2 · 8 lessons",
           "t": "Your Jarvis",
           "l": "An assistant with the memory and personality you define: four text files, a core built with tests, and chat over Telegram.",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v72/
           "href_idioma": true,
           "img": "assets/img/cursos/jarvis.jpg"
         },
@@ -165,7 +165,7 @@
           "rot": "Step 3 · 7 lessons",
           "t": "Queues: ten tasks and go to sleep",
           "l": "Send ten tasks, go to sleep and check in the morning: what goes into the queue, the ARCKHÉccbot and the gates before what matters.",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v72/
           "href_idioma": true,
           "img": "assets/img/cursos/filas.jpg"
         },
@@ -173,7 +173,7 @@
           "rot": "Step 4 · 8 lessons",
           "t": "Social media on autopilot",
           "l": "Reel in 7 stages, videos by audience and the channel for your niche that checks every number and only posts what you approved.",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v72/
           "href_idioma": true,
           "img": "assets/img/cursos/redes.jpg"
         }

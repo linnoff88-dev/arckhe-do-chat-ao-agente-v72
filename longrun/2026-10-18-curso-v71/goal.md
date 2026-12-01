@@ -8,5 +8,5 @@ Decisões: PT primeiro; vídeo = série já publicada (release video-v2.0.0 do j
 1. `python3 gerar.py` → "6 aulas + index geradas, 0 erros".
 2. `python3 validar.py` → "OK" com: cada aula tem objetivo de 1 linha, diagrama `.dg` clicável, ≥1 botêo copiar, quiz com resposta oculta, `data-competencias`, 0 `[colchetes]`/TODO, links externos 200.
 3. Screenshots por HTTP local em 1366 e 390 → sem overflow horizontal (`scrollWidth <= innerWidth`).
-4. `https://linnoff88-dev.github.io/ → 200 após push.
+4. `https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-v72/ → 200 após push.
 5. Aula final toca o vídeo geral (release jornada-agentes) e cada aula de sequência tem o vídeo da sequência.
