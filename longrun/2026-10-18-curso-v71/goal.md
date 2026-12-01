@@ -1,6 +1,6 @@
 # Goal — primeiro curso ARCKHÉ Learning v7.1: "Do chat ao agente"
 
-Pedido do Nei (18/10/2026): primeiro curso no formato v7.1 (layout do mock "Agentes de IA na Prática" + didática do ARCKHÉ_Visual_Learning_v7.md), visêo geral da formaçêo https://eventos.ARCKHÉ.pro/do-chat-ao-agente/, repo próprio, vídeo explicativo no final.
+Pedido do Nei (18/10/2026): primeiro curso no formato v7.1 (layout do mock "Agentes de IA na Prática" + didática do ARCKHÉ_Visual_Learning_v7.md), visêo geral da formaçêo https://eventos.ARCKHÉ AI/do-chat-ao-agente/, repo próprio, vídeo explicativo no final.
 
 Decisões: PT primeiro; vídeo = série já publicada (release video-v2.0.0 do jornada-agentes) — sem HeyGen novo; conteúdo só da área, dos 23 exercícios e dos guias linkados.
 
